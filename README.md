@@ -7,6 +7,8 @@ I did not put much time into it,obviously,it was just a program I made for..no p
 
 Anyways,heres a guide(the program is straightforward,but,here is one anyway):
 
+Before you do anything,go copy and paste the code from stickman.py,and then put it in your IDE/Online Editor.If you dont do this..well..You cant really do anything.
+
 1.Set your Stickmans name (i.e. Bob) at the first question.
 
 2.Set what you want your Stickman to say (i.e. "Hello,World!")
