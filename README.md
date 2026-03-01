@@ -1,3 +1,5 @@
+Firstly,lets analyze the Python script.
+
 You can run the program either on your own IDE(if it supports Python,of course),or,if you do not have an IDE that supports Python,you can use an online editor.
 
 I would recommend this one:
@@ -18,3 +20,14 @@ If you are using the Online Editor I gave above,dont forget to delete all of the
 And done!
 
 Then you get your ASCII Stickman printed out with name and your sentence!
+
+Now,the JS one.
+
+For the JS one,due to the "prompt" in the code,your gonna have to use an online JS editor.
+
+I recommend this one:
+https://playcode.io/empty-javascript
+
+Copy-Paste the code from StickJS.js and put it in the online editor.
+
+The same guide applies here with the .py one,nothing changes in functionality.
