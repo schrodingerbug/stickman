@@ -1,0 +1,16 @@
+You can run the program either on your own IDE(if it supports Python,of course),or,if you do not have an IDE that supports Python,you can use an online editor.
+
+I would recommend this one:
+https://www.onlineide.pro/playground/python
+
+I did not put much time into it,obviously,it was just a program I made for..no particular reason,really.Thats the beauty of code,isnt it?
+
+Anyways,heres a guide(the program is straightforward,but,here is one anyway):
+
+1.Set your Stickmans name (i.e. Bob) at the first question.
+
+2.Set what you want your Stickman to say (i.e. "Hello,World!")
+
+And done!
+
+Then you get your ASCII Stickman printed out with name and your sentence!
