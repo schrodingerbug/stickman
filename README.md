@@ -9,9 +9,11 @@ Anyways,heres a guide(the program is straightforward,but,here is one anyway):
 
 Before you do anything,go copy and paste the code from stickman.py,and then put it in your IDE/Online Editor.If you dont do this..well..You cant really do anything.
 
-1.Set your Stickmans name (i.e. Bob) at the first question.
+If you are using the Online Editor I gave above,dont forget to delete all of the default code in it and copy-paste the code found in stickman.py.
 
-2.Set what you want your Stickman to say (i.e. "Hello,World!")
+1.Set what you want your Stickman to say (i.e. "Hello,World!") at the first question.
+
+2.Set your Stickmans name (i.e. Bob) at the second question.
 
 And done!
 
